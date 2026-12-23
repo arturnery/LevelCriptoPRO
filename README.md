@@ -3,7 +3,7 @@
 ![Build](https://img.shields.io/github/actions/workflow/status/arturnery/LevelCriptoPRO/ci.yml?branch=main&label=build)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Node](https://img.shields.io/badge/node-20%2B-brightgreen)
-![Tests](https://img.shields.io/badge/tests-47%20passing-success)
+![Tests](https://img.shields.io/badge/tests-49%20passing-success)
 ![Deploy](https://img.shields.io/badge/deploy-Vercel-black)
 
 Landing page fullstack para o curso **Level Cripto PRO**, com sistema de captação de leads integrado a banco de dados. O projeto foi migrado de uma plataforma proprietária (Manus) para uma stack open source sob controle total do desenvolvedor, reduzindo o custo de infraestrutura a **zero**.
@@ -25,7 +25,7 @@ Landing page fullstack para o curso **Level Cripto PRO**, com sistema de captaç
 - Countdown dinâmico para abertura de turma (calculado a partir de data-alvo)
 - Carousel de depoimentos com navegação por dots e setas
 - Seções de módulos, diferenciais, eventos e FAQ com layout responsivo
-- Modal de sucesso pós-inscrição com fechamento automático
+- Modal de sucesso pós-inscrição fechado no clique
 
 ---
 
@@ -161,7 +161,7 @@ pnpm test
 
 ```
 Test Files  8 passed (8)
-     Tests  47 passed (47)
+     Tests  49 passed (49)
   Duration  1.3s
 ```
 
